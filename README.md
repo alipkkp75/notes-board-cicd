@@ -9,3 +9,5 @@ that lints, builds, deploys (two Docker containers) and tests it with Selenium (
 | `selenium-tests/` | Selenium test cases + `Dockerfile` for the test image |
 | `Jenkinsfile` | Declarative pipeline (lint, build, deploy, test, email) |
 | `.flake8` | Linting rules |
+
+The Jenkins pipeline starts automatically on every push through a GitHub webhook.
