@@ -22,7 +22,7 @@ def note_titles(driver):
 
 def test_home_page_loads(driver, base_url):
     """Test 1: the home page is served and shows the expected title and heading."""
-    expected_heading = os.environ.get("EXPECTED_HEADING", "Notes Board")
+    expected_heading = os.environ.get("EXPECTED_HEADING") or "Notes Board"
     driver.get(base_url + "/")
     assert driver.title == "Notes Board"
     assert driver.find_element(By.ID, "heading").text == expected_heading
